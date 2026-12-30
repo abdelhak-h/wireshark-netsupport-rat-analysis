@@ -68,5 +68,3 @@ Plain HTTP on port 443, a mismatch worth alerting on.
 ## Skills practiced
 
 Wireshark display filters, DNS, HTTP and Kerberos analysis, HTTP object export, file hashing, VirusTotal lookup, incident reporting.
-
-*Completed as a guided learning exercise with AI assistance.*
